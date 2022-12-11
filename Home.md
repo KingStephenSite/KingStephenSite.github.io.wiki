@@ -98,4 +98,4 @@ Entire Terms. These Terms constitute the entire agreement between you and us reg
 
 Your Privacy. Please read our Privacy Policy.
 
-Copyright/Trademark Information. We're not a registered business. But we will think of you badly if you post copies of our site. This is considered plagiarism and we will try our best to take your site off the internet. Read our article on plagiarizing our site.
+Copyright/Trademark Information. We're not a registered business. But we will think of you badly if you post copies of our site. This is considered plagiarism and we will try our best to take your site off the internet. Read our article on [plagiarizing our site](https://github.com/KingStephenSite/KingStephenSite.github.io/wiki/About-plagiarism-on-our-site.#about-plagiarising-our-site).
